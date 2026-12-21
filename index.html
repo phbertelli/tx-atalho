@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TX</title>
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-title" content="TX">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-512.png">
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b4a9a;color:#fff;font:600 17px system-ui,sans-serif;text-align:center}a{color:#fff}img{width:96px;border-radius:22px;display:block;margin:0 auto 16px}</style>
+</head>
+<body>
+<div><img src="apple-touch-icon.png" alt=""><p>Abrindo o prontuário…</p><p><a href="https://claude.ai/artifact/Aiw61XQaYFBWCzfZ1624XB">Toque aqui se não abrir</a></p><p id="h" style="font-weight:400;font-size:15px;max-width:300px;opacity:.9"></p></div>
+<script>
+// Na primeira visita, mostra como adicionar à Tela de Início; depois disso, redireciona direto.
+try{if(localStorage.getItem('tx-ok')){location.replace('https://claude.ai/artifact/Aiw61XQaYFBWCzfZ1624XB')}else{localStorage.setItem('tx-ok','1');document.getElementById('h').textContent='Para criar o atalho: toque em Compartilhar e depois em "Adicionar à Tela de Início". Depois disso, o atalho abre o prontuário direto.'}}catch(e){location.replace('https://claude.ai/artifact/Aiw61XQaYFBWCzfZ1624XB')}
+</script>
+</body>
+</html>
